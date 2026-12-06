@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Md. Towfiqur Rahman, data analyst focused on data governance, automation and AI-enabled reporting. Dhaka, Bangladesh.">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Md. Towfiqur Rahman</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one-column report. Hero with a to-scale career timeline, a stat strip, then ruled sections with a left label rail. */
+:root{
+  --bg:#F2F5F8; --surface:#FFFFFF; --fg:#0E1A2B; --muted:#55657A; --line:#D5DDE6;
+  --accent:#1F4FD8; --accent-ink:#FFFFFF; --accent-soft:#E3EAFB; --signal:#B86E00;
+  --font-display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0C121A; --surface:#131B26; --fg:#E7EDF4; --muted:#93A2B6; --line:#243142;
+  --accent:#8AA6FF; --accent-ink:#0C121A; --accent-soft:#1B2740; --signal:#F0B44C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0C121A; --surface:#131B26; --fg:#E7EDF4; --muted:#93A2B6; --line:#243142;
+  --accent:#8AA6FF; --accent-ink:#0C121A; --accent-soft:#1B2740; --signal:#F0B44C; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--font-body);
+  padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.eyebrow{font:500 12px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* top bar */
+html{scroll-padding-top:84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px 16px;padding-block:14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.logo rect{fill:var(--accent)}
+.logo path{stroke:var(--accent-ink)}
+.top .mark{font:700 17px/1 var(--font-display)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.top nav a{color:var(--muted);text-decoration:none;font-size:14px;padding-block:4px;border-bottom:2px solid transparent}
+.top nav a:hover{color:var(--fg)}
+.top nav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+button.theme{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 12px;font:500 12px/1 var(--font-mono);cursor:pointer}
+button.theme:hover{border-color:var(--accent);color:var(--accent)}
+.tl-row{cursor:pointer;border-radius:6px;padding:6px 8px;margin:-6px -8px}
+.tl-row:hover,.tl-row.sel{background:var(--accent-soft)}
+.jobbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:28px}
+.jobbar .hint{font-size:13px;color:var(--muted);flex:1 1 16rem}
+button.tog,button.all{font:500 11px/1 var(--font-mono);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:4px;padding:7px 10px;cursor:pointer}
+button.tog:hover,button.all:hover{border-color:var(--accent);color:var(--accent)}
+.job.sel h3{color:var(--accent)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;padding-block:64px 56px;align-items:start}
+.hero h1{font:700 clamp(2.3rem,5vw,3.6rem)/1.04 var(--font-display);letter-spacing:-.025em;margin:16px 0 20px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:1.04rem;color:var(--muted);max-width:58ch;margin:0 0 26px}
+.scope{display:grid;gap:10px;margin:0 0 26px}
+.scope div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:12px;align-items:baseline}
+.scope .k{font:500 11px/1.4 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font:500 12px/1 var(--font-mono);padding:8px 10px;border:1px solid var(--line);background:var(--surface);border-radius:4px}
+.chips.now li{border-color:var(--accent);color:var(--accent)}
+.contact{display:grid;gap:8px;font:400 13.5px/1.4 var(--font-mono)}
+.contact div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.contact span.k{color:var(--muted);width:4.4rem}
+.contact .v{user-select:all;overflow-wrap:anywhere;min-width:0}
+button.copy{font:500 11px/1 var(--font-mono);padding:6px 9px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:4px;cursor:pointer}
+button.copy:hover{border-color:var(--accent);color:var(--accent)}
+
+/* timeline panel */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px 22px 18px}
+.panel h2{font:500 12px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.panel .sub{font-size:13px;color:var(--muted);margin:0 0 18px}
+.tl{display:grid;gap:14px}
+.tl-row .lab{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;margin-bottom:5px}
+.tl-row .lab b{font-weight:600}
+.tl-row .lab span{font-family:var(--font-mono);color:var(--muted);font-size:11.5px;white-space:nowrap}
+.track{position:relative;height:12px;background:
+  repeating-linear-gradient(to right,var(--line) 0,var(--line) 1px,transparent 1px,transparent var(--yr));border-bottom:1px solid var(--line)}
+.bar{position:absolute;top:2px;bottom:2px;background:var(--accent);border-radius:2px;min-width:3px}
+.bar.now{background:var(--signal)}
+.axis{position:relative;height:16px;margin-top:6px;font:400 11px/16px var(--font-mono);color:var(--muted)}
+.axis i{position:absolute;font-style:normal;transform:translateX(-50%)}
+.axis i:last-child{transform:translateX(-100%)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}
+.stat{padding:26px 20px 26px 0}
+.stat+.stat{padding-left:20px;border-left:1px solid var(--line)}
+.stat b{display:block;font:700 clamp(1.9rem,4vw,2.7rem)/1 var(--font-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+
+/* sections */
+section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;padding-block:56px;border-bottom:1px solid var(--line)}
+section>h2{font:500 12px/1.2 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:6px 0 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}
+.grid2 h3{font:700 1.05rem/1.25 var(--font-display);margin:0 0 6px}
+.grid2 p{margin:0;font-size:14.5px;color:var(--muted)}
+
+.ach{margin:0;padding:0;list-style:none;display:grid;gap:22px}
+.ach li{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:8px 28px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.ach li:last-child{border:0;padding-bottom:0}
+.ach b{font:700 1.02rem/1.3 var(--font-display)}
+.ach span{font-size:15px;color:var(--muted)}
+
+.job{display:grid;gap:12px;padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.job header{display:flex;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;align-items:baseline}
+.job h3{font:700 1.25rem/1.25 var(--font-display);margin:0;letter-spacing:-.01em}
+.job .when{font:400 12.5px/1.4 var(--font-mono);color:var(--muted);white-space:nowrap}
+.job .org{color:var(--muted);font-size:14.5px;margin:0}
+.bul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.bul li{font-size:15px;padding-left:18px;position:relative}
+.bul li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:var(--fg)}
+.now-tag{font:500 10.5px/1 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--signal);border:1px solid var(--signal);padding:3px 6px;border-radius:3px;margin-left:10px;vertical-align:middle}
+
+.tech{display:grid;gap:0}
+.tech div{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:20px;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
+.tech div:first-child{padding-top:0}.tech div:last-child{border:0;padding-bottom:0}
+.tech b{font-weight:600}
+.tech span{color:var(--muted)}
+
+.edu{display:grid;gap:0}
+.edu div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding-block:16px;border-bottom:1px solid var(--line)}
+.edu div:first-child{padding-top:0}.edu div:last-child{border:0;padding-bottom:0}
+.edu .yr{font:500 13px/1.6 var(--font-mono);color:var(--accent)}
+.edu b{display:block;font-weight:600}
+.edu span{color:var(--muted);font-size:14.5px}
+
+.recs{display:grid;gap:26px}
+.rec h3{font:700 1.08rem/1.25 var(--font-display);margin:0 0 6px}
+.rec p{margin:0;color:var(--muted);font-size:15px;max-width:62ch}
+
+footer{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-block:36px 48px;font-size:13px;color:var(--muted)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:44px 40px}
+  section{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:44px}
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .ach li{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){padding-left:0;border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:520px){
+  .edu div,.tech div,.scope div{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+@media (prefers-reduced-motion:no-preference){.bar{transition:filter .15s}.bar:hover{filter:brightness(1.15)}}
+</style>
+
+</head>
+<body>
+<div class="wrap" id="top">
+  <div class="top">
+    <a class="logo" href="#top" aria-label="Md. Towfiqur Rahman, back to top">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8"/><path d="M8 11h11M13.5 11v13" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M21 24v-13h4.5a3.5 3.5 0 0 1 0 7H21m4 0l3.5 6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <span class="mark">Md. Towfiqur Rahman</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#focus">Competencies</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch light or dark mode">Dark mode</button>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Data Analyst · Governance, Automation &amp; AI-Enabled Reporting</div>
+      <h1>Messy business data, turned into <em>reports people can trust.</em></h1>
+      <p class="lede">I have spent nearly 11 years working with business data across digital advertising, FMCG distribution, energy, online marketplaces and central banking. At Aleph Digital since 2022, I look after the data models, quality standards and reporting for Bangladesh and Sri Lanka, and I use AI tools to automate manual reporting.</p>
+      <div class="scope">
+        <div><span class="k">Markets now</span><ul class="chips now"><li>Bangladesh</li><li>Sri Lanka</li></ul></div>
+        <div><span class="k">Earlier</span><ul class="chips"><li>Cambodia</li><li>Nepal</li><li>UAE</li></ul></div>
+        <div><span class="k">Platforms now</span><ul class="chips now"><li>Google</li><li>TikTok</li><li>OpenAI</li></ul></div>
+        <div><span class="k">Earlier</span><ul class="chips"><li>Meta</li><li>Spotify</li></ul></div>
+      </div>
+      <div class="contact">
+        <div><span class="k">Email</span><span class="v" id="em">mtrafid@gmail.com</span><button class="copy" data-copy="em" type="button">Copy</button></div>
+        <div><span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/md-towfiqur-rahman/">linkedin.com/in/md-towfiqur-rahman</a></div>
+      </div>
+    </div>
+
+    <aside class="panel" aria-label="Career timeline">
+      <h2>Career, to scale</h2>
+      <p class="sub">Oct 2015 to today. Bar length is time in role.</p>
+      <div class="tl" id="tl"></div>
+      <div class="axis" id="axis" aria-hidden="true"></div>
+    </aside>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>~11</b><span>years working with business data and reporting</span></div>
+    <div class="stat"><b>5</b><span>industries, from advertising to central banking</span></div>
+    <div class="stat"><b>10,000+</b><span>people mentored in analytics and reporting automation</span></div>
+    <div class="stat"><b>3</b><span>platforms covered today: Google, TikTok, OpenAI</span></div>
+  </div>
+
+  <section id="focus">
+    <h2>Core competencies</h2>
+    <div class="grid2">
+      <div><h3>Data governance and quality</h3><p>Data standards and procedures, CRM data integrity, reconciliation, audit controls and risk mitigation.</p></div>
+      <div><h3>Data modeling and analytics</h3><p>Data models, BigQuery and Salesforce data, reporting layers, forecasting and anomaly detection.</p></div>
+      <div><h3>AI and automation</h3><p>AI-assisted analysis and pipeline automation with Claude and Google AI Studio, SQL and Apps Script.</p></div>
+      <div><h3>Stakeholder reporting and training</h3><p>Gathering requirements, executive and business-review reporting, mentoring and teaching.</p></div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Key achievements</h2>
+    <ul class="ach">
+      <li><b>Owned the data for two markets</b><span>Look after the data models, CRM standards and reporting for Bangladesh and Sri Lanka across Google, TikTok and OpenAI, after earlier coverage of Meta and Spotify, and of the Cambodia, Nepal and UAE markets.</span></li>
+      <li><b>Cleaner CRM data</b><span>Enforced Salesforce CRM validation standards across multi-country teams.</span></li>
+      <li><b>Less manual reporting</b><span>Designed scheduled BigQuery-to-Google-Sheets pipelines with daily triggers, built with AI assistance and reviewed and tested before release, so leadership reports refresh on their own.</span></li>
+      <li><b>Numbers that tie out</b><span>Reconciled Salesforce booked data against platform API data by ad account, and documented the gaps by client for review.</span></li>
+      <li><b>Teaching at scale</b><span>Mentored 10,000+ people in Excel modeling, data analytics and reporting automation, and taught Aleph's global Digital Ad Expert <a href="https://learn.digitaladexpert.com/digital-ad-courses/masterclass-unleash-the-power-of-your-data-with-excel/">masterclass on data with Excel</a>.</span></li>
+      <li><b>Quick promotion</b><span>Moved from Sales Coordinator to Senior Executive at Kazi &amp; Kazi Tea Estate within six months.</span></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div>
+      <article class="job">
+        <header>
+          <h3>Multiplatform Data Analyst (Operations Specialist)<span class="now-tag">Current</span></h3>
+          <span class="when">Jan 2022 – Present</span>
+        </header>
+        <p class="org">Aleph Digital · South Asia Regional Operations</p>
+        <ul class="bul">
+          <li>Look after the data function for Bangladesh and Sri Lanka (earlier also Cambodia, Nepal and the UAE), advising commercial directors on what data they need and how reliable it is.</li>
+          <li>Designed the reporting data layer in Google BigQuery and Google Sheets, bringing Salesforce and ad-platform data together through governed reference tables.</li>
+          <li>Set and enforce data standards for Salesforce CRM, including validation rules, quality checks and procedures, across multi-country teams.</li>
+          <li>Automated scheduled pipelines, row sync and clean-up with SQL and Google Apps Script, using AI-assisted development with full review and testing.</li>
+          <li>Reconcile Salesforce booked data against platform API data by ad account, and document discrepancies and their causes.</li>
+          <li>Use predictive models in Google AI Studio to assess quarterly trends and spot revenue leakage, then turn the findings into recommendations for monthly and quarterly business reviews.</li>
+          <li>Mentor operations staff in analytics and reporting automation.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>Senior Executive, Coordination &amp; MIS</h3><span class="when">Mar 2020 – Nov 2021</span></header>
+        <p class="org">Kazi &amp; Kazi Tea Estate Ltd. · Dhaka, Bangladesh</p>
+        <ul class="bul">
+          <li>Designed and ran automated Excel reporting systems that joined sales, inventory and distributor data for leadership.</li>
+          <li>Reconciled primary and secondary distributor data in Tally ERP to keep trade spend and budget records accurate.</li>
+          <li>Built the target, KPI and territory datasets behind performance benchmarking and quarterly incentive calculations.</li>
+          <li>Produced nationwide performance reports across distributor houses and retail channels.</li>
+          <li>Promoted from Sales Coordinator within six months. Recognized as a COVID-19 Front Fighter for keeping channel coordination running through lockdowns.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>MIS Executive</h3><span class="when">Oct 2019 – Feb 2020</span></header>
+        <p class="org">Bashundhara LP Gas Ltd. · Chattogram Division, Bangladesh</p>
+        <ul class="bul">
+          <li>Analyzed market share, distribution reach and volume data across LPG, Food and Autogas to size local market opportunities.</li>
+          <li>Validated trade client and distributor databases, which improved data reliability and showed where coverage was missing.</li>
+          <li>Worked with regional managers to cut reporting delays.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>Sales &amp; Service Center Executive</h3><span class="when">Apr 2016 – Sep 2019</span></header>
+        <p class="org">Bikroy.com Limited · Dhaka, Bangladesh</p>
+        <ul class="bul">
+          <li>Oversaw ad moderation quality and fraud detection to protect marketplace integrity.</li>
+          <li>Built management reports on service turnaround, resolution rates and productivity. Won Employee of the Month and Team of the Month multiple times.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>Intern, Information Systems Development</h3><span class="when">Oct 2015 – Dec 2015</span></header>
+        <p class="org">Bangladesh Bank (Central Bank of Bangladesh) · Dhaka</p>
+        <ul class="bul">
+          <li>Compiled technical system documentation and tracked software milestone compliance for central banking information systems.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical expertise</h2>
+    <div class="tech">
+      <div><b>Languages</b><span>SQL (BigQuery GoogleSQL), JavaScript (Google Apps Script)</span></div>
+      <div><b>Data platforms</b><span>Google BigQuery, Salesforce CRM, Tally ERP</span></div>
+      <div><b>BI and modeling</b><span>Google Looker Studio, advanced Google Sheets and Excel modeling</span></div>
+      <div><b>AI and automation</b><span>Claude with BigQuery, Sheets, Drive and Docs connectors, Google AI Studio, scheduled triggers</span></div>
+      <div><b>Ad platforms</b><span>Google Ads, Meta Business Manager, TikTok Business Center</span></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><span class="yr">2021</span><p style="margin:0"><b>Post Graduate Diploma in Information Technology (PGDIT)</b><span>Institute of Information Technology, Jahangirnagar University</span></p></div>
+      <div><span class="yr">2018</span><p style="margin:0"><b>MBA in Management Information Systems</b><span>East West University, Dhaka</span></p></div>
+      <div><span class="yr">2015</span><p style="margin:0"><b>BBA in Management Information Systems</b><span>East West University, Dhaka</span></p></div>
+    </div>
+  </section>
+
+  <section id="mentoring">
+    <h2>Leadership, mentorship &amp; recognition</h2>
+    <div class="recs">
+      <div class="rec">
+        <h3>Advanced Analytics Mentor, <a href="https://coderstrust.global/mentor/md-towfiqur-rahman/">CodersTrust</a> and <a href="https://platform.futurenation.gov.bd/courses/365">futurenation</a></h3>
+        <p>Led capability programs that coached and mentored 10,000+ people in advanced Excel modeling, data analytics and reporting automation.</p>
+      </div>
+      <div class="rec">
+        <h3>Masterclass Speaker, Aleph</h3>
+        <p>Taught <a href="https://learn.digitaladexpert.com/digital-ad-courses/masterclass-unleash-the-power-of-your-data-with-excel/">"Unleash the Power of your Data with Excel – Masterclass"</a> on Aleph's global Digital Ad Expert learning platform.</p>
+      </div>
+      <div class="rec">
+        <h3>COVID-19 Front Fighter, Kazi &amp; Kazi Tea Estate Ltd.</h3>
+        <p>Recognized for sustaining nationwide sales coordination through lockdowns.</p>
+      </div>
+      <div class="rec">
+        <h3>Employee of the Month and Team of the Month, Bikroy.com</h3>
+        <p>Awarded multiple times for operational discipline and SLA attainment.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Md. Towfiqur Rahman · Dhaka, Bangladesh</span>
+    <span>mtrafid@gmail.com</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var roles=[
+    ["Aleph Digital","Data Analyst",2022,1,2026,12,true],
+    ["Kazi & Kazi","Sr Exec, Coordination & MIS",2020,3,2021,11,false],
+    ["Bashundhara LP Gas","MIS Executive",2019,10,2020,2,false],
+    ["Bikroy.com","Sales & Service Center Exec",2016,4,2019,9,false],
+    ["Bangladesh Bank","Intern",2015,10,2015,12,false]
+  ];
+  var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function idx(y,m){return (y-2015)*12+(m-10)}
+  var total=idx(2026,12)+1;
+  var tl=document.getElementById("tl");
+  var yr=(12/total*100)+"%";
+  roles.forEach(function(r){
+    var s=idx(r[2],r[3]), e=idx(r[4],r[5])+1;
+    var row=document.createElement("div"); row.className="tl-row";
+    var when=M[r[3]-1]+" "+String(r[2]).slice(2)+" – "+(r[6]?"now":M[r[5]-1]+" "+String(r[4]).slice(2));
+    row.innerHTML='<div class="lab"><b></b><span></span></div><div class="track" style="--yr:'+yr+'"><div class="bar'+(r[6]?' now':'')+'"></div></div>';
+    row.querySelector("b").textContent=r[0];
+    row.querySelector("span").textContent=when;
+    var bar=row.querySelector(".bar");
+    bar.style.left=(s/total*100)+"%"; bar.style.width=((e-s)/total*100)+"%";
+    bar.title=r[0]+" · "+r[1]+" · "+when;
+    tl.appendChild(row);
+  });
+  var axis=document.getElementById("axis");
+  [[2016,1,"2016"],[2019,1,"2019"],[2022,1,"2022"],[2025,1,"2025"]].forEach(function(t){
+    var el=document.createElement("i"); el.textContent=t[2];
+    el.style.left=(idx(t[0],t[1])/total*100)+"%"; axis.appendChild(el);
+  });
+  var end=document.createElement("i"); end.textContent="2026"; end.style.left="100%"; axis.appendChild(end);
+
+  document.querySelectorAll("button.copy").forEach(function(b){
+    b.addEventListener("click",function(){
+      var node=document.getElementById(b.getAttribute("data-copy"));
+      var done=function(){var t=b.textContent;b.textContent="Copied";setTimeout(function(){b.textContent=t},1400)};
+      var fallback=function(){var r=document.createRange();r.selectNodeContents(node);var s=getSelection();s.removeAllRanges();s.addRange(r)};
+      try{navigator.clipboard.writeText(node.textContent).then(done,fallback)}catch(e){fallback()}
+    });
+  });
+
+  // experience cards: hide or show details, jump from the timeline
+  var jobs=[].slice.call(document.querySelectorAll("article.job"));
+  var rows=[].slice.call(document.querySelectorAll(".tl-row"));
+  function setOpen(j,open){
+    var list=j.querySelector(".bul"), b=j.querySelector(".tog");
+    list.hidden=!open; b.setAttribute("aria-expanded",String(open));
+    b.textContent=open?"Hide details":"Show details";
+  }
+  jobs.forEach(function(j,i){
+    j.id="job-"+i;
+    var b=document.createElement("button");
+    b.type="button"; b.className="tog"; b.setAttribute("aria-expanded","true"); b.textContent="Hide details";
+    b.addEventListener("click",function(){setOpen(j,j.querySelector(".bul").hidden)});
+    j.querySelector("header").appendChild(b);
+  });
+  var bar=document.createElement("div"); bar.className="jobbar";
+  var hint=document.createElement("span"); hint.className="hint";
+  hint.textContent="Click a bar in the career timeline to jump to that role.";
+  bar.appendChild(hint);
+  [["Expand all",true],["Collapse all",false]].forEach(function(p){
+    var b=document.createElement("button"); b.type="button"; b.className="all"; b.textContent=p[0];
+    b.addEventListener("click",function(){jobs.forEach(function(j){setOpen(j,p[1])})});
+    bar.appendChild(b);
+  });
+  jobs[0].parentNode.insertBefore(bar,jobs[0]);
+
+  function select(i){
+    jobs.forEach(function(j,k){j.classList.toggle("sel",k===i)});
+    rows.forEach(function(r,k){r.classList.toggle("sel",k===i)});
+    setOpen(jobs[i],true);
+    var calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    jobs[i].scrollIntoView({behavior:calm?"auto":"smooth",block:"center"});
+  }
+  rows.forEach(function(r,i){
+    r.tabIndex=0; r.setAttribute("role","button"); r.setAttribute("aria-label","Show role at "+roles[i][0]);
+    r.addEventListener("click",function(){select(i)});
+    r.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(i)}});
+  });
+
+  // light / dark switch, remembered per viewer when storage allows
+  var root=document.documentElement, tbtn=document.getElementById("theme");
+  function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+  function paint(){tbtn.textContent=isDark()?"Light mode":"Dark mode"}
+  try{var saved=localStorage.getItem("tr-theme"); if(saved) root.setAttribute("data-theme",saved)}catch(e){}
+  tbtn.addEventListener("click",function(){
+    var next=isDark()?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("tr-theme",next)}catch(e){}
+    paint();
+  });
+  paint();
+
+  // highlight the nav link of the section in view
+  var links=[].slice.call(document.querySelectorAll(".top nav a"));
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}
+      });
+    },{rootMargin:"-40% 0px -55% 0px"});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute("href")); if(s) io.observe(s)});
+  }
+})();
+</script>
+
+</body>
+</html>
