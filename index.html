@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://towfiqur.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Md. Towfiqur Rahman">
-<meta name="theme-color" content="#0A0F16">
+<meta name="theme-color" content="#0F1E28">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Md. Towfiqur Rahman">
@@ -28,7 +28,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Md. Towfiqur Rahman","url":"https://towfiqur.com/","image":"https://towfiqur.com/og-image.png","jobTitle":"Data Analyst","description":"Data analyst at Aleph Digital in Dhaka, Bangladesh, with nearly 11 years of experience in data governance, Salesforce data quality and automated reporting with SQL, BigQuery and Google Apps Script.","worksFor":{"@type":"Organization","name":"Aleph Digital"},"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"East West University"},{"@type":"CollegeOrUniversity","name":"Jahangirnagar University"}],"sameAs":["https://www.linkedin.com/in/md-towfiqur-rahman/","https://www.facebook.com/abircatalyst"],"knowsAbout":["Data governance","Data quality","SQL","Google BigQuery","Google Apps Script","Salesforce CRM","Looker Studio","Reporting automation","AI-assisted analytics"]}
 </script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Special+Elite&family=Pinyon+Script&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;700;800&display=swap">
 <style>
 /* Layout: dark engineering-console look. Hero with a terminal card, then ruled sections on a left label rail, charts drawn from real career dates. */
 :root{
@@ -256,7 +256,7 @@ footer{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;p
 /* social icon buttons */
 .social{display:flex;gap:10px;flex-wrap:wrap}
 .sbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;transition:transform .2s,filter .2s}.sbtn .logo{width:40px;height:40px;display:block}
-.sbtn:hover{transform:translateY(-3px) scale(1.06);filter:drop-shadow(0 6px 10px rgba(77,163,255,.35))}
+.sbtn:hover{transform:translateY(-3px) scale(1.06);filter:drop-shadow(0 6px 10px rgba(47,125,250,.4))}
 /* animated network background */
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .wrap{position:relative;z-index:1}
@@ -291,6 +291,42 @@ footer{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;p
   .top nav .theme{margin-top:auto;border-radius:10px}
   .top nav .theme.lit{color:var(--signal)}
 }
+
+@font-face{font-family:"Alascripty";src:url("/Alascripty.woff2") format("woff2"),url("/Alascripty.ttf") format("truetype"),url("/Alascripty.otf") format("opentype");font-display:swap}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at center,var(--surface) 0,var(--bg) 70%);display:grid;place-items:center;transition:opacity .9s ease,visibility .9s;cursor:pointer}
+#pre.out{opacity:0;visibility:hidden}
+#pre canvas{position:absolute;inset:0;width:100%;height:100%}
+#pre .pc{position:relative;text-align:center;pointer-events:none;padding:0 16px}
+#pre .pn{font:400 clamp(2.1rem,7vw,4.6rem)/1.05 "Allerta Stencil",Impact,"Arial Narrow",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--fg);opacity:0;text-shadow:2px 0 rgba(47,125,250,.8),-2px 0 rgba(51,143,163,.8)}
+#pre .pn.go{animation:lpin 1s steps(16) .2s both,lpglitch 2.6s linear 1.6s infinite}
+@keyframes lpin{0%{opacity:0;transform:translateX(-14px) skewX(-10deg)}15%{opacity:1;transform:translateX(12px)}30%{opacity:.15}45%{opacity:1;transform:translateX(-8px) skewX(7deg)}65%{opacity:.5;transform:translateX(4px)}100%{opacity:1;transform:none}}
+@keyframes lpglitch{0%,84%,100%{transform:none;clip-path:none;text-shadow:2px 0 rgba(47,125,250,.8),-2px 0 rgba(51,143,163,.8)}86%{transform:translateX(-8px);clip-path:inset(18% 0 52% 0);text-shadow:9px 0 rgba(47,125,250,.95),-9px 0 rgba(51,143,163,.95)}89%{transform:translateX(9px);clip-path:inset(58% 0 10% 0)}92%{transform:translateX(-3px);clip-path:none;text-shadow:5px 0 rgba(47,125,250,.9),-5px 0 rgba(51,143,163,.9)}95%{transform:none}}
+#pre .pn::after{content:"";display:block;height:4px;margin:12px auto 0;width:56%;background:repeating-linear-gradient(115deg,var(--signal) 0 10px,transparent 10px 16px);opacity:.85}
+@keyframes lpshake{0%,90%,100%{transform:none}92%{transform:translate(-5px,2px)}95%{transform:translate(6px,-2px)}}
+#pre canvas{animation:lpshake 3.1s steps(1) infinite}
+#pre::before{content:"";position:absolute;inset:-50%;pointer-events:none;z-index:2;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.9%27%20numOctaves%3D%272%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20values%3D%270%200%200%200%201%200%200%200%200%201%200%200%200%200%201%200%200%200%201%200%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23n%29%27%2F%3E%3C%2Fsvg%3E");animation:grain .6s steps(5) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,4%)}100%{transform:translate(5%,-2%)}}
+#pre::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.65) 100%)}
+#pre .pc,#pre .lg,#pre .ps{z-index:3}
+#pre .lg{position:absolute;left:20px;bottom:18px;font:400 11px/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#pre .lg b{display:inline-block;width:8px;height:8px;border-radius:2px;margin:0 6px 0 0;vertical-align:0}
+#pre .lg b+b{}
+#pre .cd{position:relative;width:56px;height:56px;margin:26px auto 0;display:grid;place-items:center;opacity:0;animation:tgin 1s ease 1.2s forwards}
+#pre .cd svg{position:absolute;inset:0;width:100%;height:100%}
+#pre .cd span{font:400 20px/1 "Allerta Stencil",Impact,sans-serif;color:var(--fg);letter-spacing:.02em}
+#pre .cd span.tick{animation:tick .6s ease}
+@keyframes tick{from{opacity:0;transform:scale(1.35)}to{opacity:1;transform:none}}
+#pre .tg{margin-top:14px;font:500 11px/1.4 var(--font-body);letter-spacing:.32em;text-transform:uppercase;color:var(--muted);opacity:0;animation:tgin 1.2s ease 2.6s forwards}
+@keyframes tgin{to{opacity:1}}
+#pre .ps{position:absolute;right:20px;bottom:18px;font:400 11px/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+html.preon{overflow:hidden}
+#pre .pc,#pre canvas,#pre .lg,#pre .ps{transition:transform .9s cubic-bezier(.65,0,.35,1),opacity .8s ease}
+#pre.zo .pc,#pre.zo canvas{transform:scale(2.2);opacity:0}
+#pre.zo .lg,#pre.zo .ps{opacity:0}
+html.launch .wrap{animation:launchin 1s ease both}
+@keyframes launchin{from{opacity:0}to{opacity:1}}
+@media print{#pre{display:none}}
 @media print{#bg{display:none}}
 /* scroll typing: letters appear as you scroll, with a caret at the typing position */
 .w{white-space:nowrap}
@@ -333,11 +369,206 @@ footer{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;p
   .top nav{gap:12px}
 }
 @media (prefers-reduced-motion:reduce){.bar,.hb-fill,.dots i,.cur{animation:none}.tile{transition:none}}
+
+/* ===== Industrial layout + Aleph Digital palette (overrides) ===== */
+:root{
+  --bg:#0F1E28; --surface:#132134; --surface2:#1A2739; --fg:#FFFFFF; --muted:rgba(255,255,255,.62); --line:rgba(255,255,255,.14);
+  --accent:#2F7DFA; --accent-ink:#FFFFFF; --accent-soft:rgba(47,125,250,.16); --signal:#338FA3; --ok:#7EC8A0;
+  --c1:#2F7DFA; --c2:#338FA3; --c3:#7EC8A0; --c4:#4D6E7A; --c5:#D9DEE1;
+  --font-display:"Allerta Stencil",Impact,"Arial Narrow",sans-serif;
+  --font-body:"Barlow","DM Sans",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --font-cond:"Barlow Condensed","Barlow",sans-serif;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
+  --bg:#F7F8F9; --surface:#FFFFFF; --surface2:#EEF1F3; --fg:#0F1E28; --muted:rgba(15,30,40,.68); --line:rgba(15,30,40,.14);
+  --accent:#1E64D6; --accent-ink:#FFFFFF; --accent-soft:#E1ECFB; --signal:#2A7586; --ok:#1F8B4C;
+  --c1:#2F7DFA; --c2:#338FA3; --c3:#3A8C5C; --c4:#4D6E7A; --c5:#0D347A}}
+:root[data-theme="light"]{
+  --bg:#F7F8F9; --surface:#FFFFFF; --surface2:#EEF1F3; --fg:#0F1E28; --muted:rgba(15,30,40,.68); --line:rgba(15,30,40,.14);
+  --accent:#1E64D6; --accent-ink:#FFFFFF; --accent-soft:#E1ECFB; --signal:#2A7586; --ok:#1F8B4C;
+  --c1:#2F7DFA; --c2:#338FA3; --c3:#3A8C5C; --c4:#4D6E7A; --c5:#0D347A}
+body{font-size:17px;font-family:var(--font-body)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%272%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20values%3D%270%200%200%200%201%200%200%200%200%201%200%200%200%200%201%200%200%200%201%200%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23n%29%27%2F%3E%3C%2Fsvg%3E")}
+.logo .mark{font:400 16px/1 var(--font-display);letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font:400 clamp(2.1rem,4.8vw,3.6rem)/1.06 var(--font-display);letter-spacing:.02em;text-transform:uppercase;text-shadow:1.5px 0 rgba(47,125,250,.5),-1.5px 0 rgba(51,143,163,.45)}
+.hero h1 .kicker{font:500 13px/1.4 var(--font-mono);text-shadow:none;letter-spacing:.14em}
+.hero h1:hover{animation:lpg .5s steps(2) 2}
+@keyframes lpg{0%,100%{transform:none}30%{transform:translateX(-4px);clip-path:inset(10% 0 55% 0)}60%{transform:translateX(5px);clip-path:inset(55% 0 5% 0)}}
+.hero p,.lede{font-size:1.12rem}
+section>h2{font:400 clamp(1.3rem,2.4vw,1.7rem)/1.1 var(--font-display);letter-spacing:.09em;color:var(--fg);margin-top:4px}
+section>h2::before{content:"";display:block;width:46px;height:5px;margin-bottom:12px;background:repeating-linear-gradient(115deg,var(--accent) 0 9px,transparent 9px 14px)}
+.card h3{font:500 12px/1.3 var(--font-mono);letter-spacing:.14em}
+.tile h3{font:600 1.15rem/1.2 var(--font-cond);text-transform:uppercase;letter-spacing:.05em}
+.job h3{font:700 1.4rem/1.15 var(--font-cond);text-transform:uppercase;letter-spacing:.04em}
+.stat b{font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+.btn{font:600 14px/1 var(--font-cond);letter-spacing:.12em;text-transform:uppercase;border-radius:2px}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.pri:hover{filter:none;background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.card,.tile,.console,.stepinfo,.tags li,.pill,.opts label,input[type=text],input[type=email],textarea,.now-tag,.sbtn,button.theme,.tl-row,.hb-row,.legend li,.bar,.hb-track,.hb-fill{border-radius:2px}
+.card,.tile{border-color:var(--line);box-shadow:inset 0 2px 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}
+.tile:hover,.card:hover{border-color:var(--accent)}
+.hero::before{opacity:.5}
+.dots i{border-radius:1px}
+@media (min-width:1000px){
+  .top nav a.nl,.top nav .btn{font:600 14px/1 var(--font-cond);letter-spacing:.14em;text-transform:uppercase}
+  .top{border-right:1px solid var(--line)}
+}
+
+/* ask-about-me assistant */
+#ask-btn{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:2px;font:600 14px/1 var(--font-cond);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 30px -8px rgba(47,125,250,.55);transition:transform .2s,filter .2s}
+#ask-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+#ask-btn svg{width:20px;height:20px}
+#ask{position:fixed;right:20px;bottom:80px;z-index:61;width:min(380px,calc(100vw - 24px));height:min(540px,calc(100vh - 110px));display:none;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:2px;box-shadow:0 24px 60px -20px rgba(0,0,0,.7),inset 0 2px 0 0 var(--accent);overflow:hidden}
+#ask.open{display:flex;animation:askin .22s ease-out}
+@keyframes askin{from{opacity:0;transform:translateY(10px)}}
+#ask header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface2)}
+#ask header b{font:400 15px/1.1 var(--font-display);letter-spacing:.07em;text-transform:uppercase}
+#ask header small{display:block;margin-top:4px;font:400 11px/1.3 var(--font-mono);color:var(--muted);letter-spacing:.04em}
+#ask header button{background:none;border:0;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:4px 8px}
+#ask header button:hover{color:var(--fg)}
+#ask-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.am{max-width:88%;padding:10px 13px;font-size:14.5px;line-height:1.5;border-radius:2px;white-space:pre-line}
+.am.bot{align-self:flex-start;background:var(--surface2);border:1px solid var(--line);color:var(--fg)}
+.am.me{align-self:flex-end;background:var(--accent);color:var(--accent-ink)}
+.am a.go{display:inline-block;margin-top:8px;font:600 12px/1 var(--font-cond);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:7px 10px;text-decoration:none;border-radius:2px}
+.am a.go:hover{background:var(--accent);color:var(--accent-ink)}
+.am.typing{display:flex;gap:5px;padding:14px 14px}
+.am.typing i{width:6px;height:6px;border-radius:50%;background:var(--muted);animation:askdot 1s infinite}
+.am.typing i:nth-child(2){animation-delay:.15s}.am.typing i:nth-child(3){animation-delay:.3s}
+@keyframes askdot{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+#ask-chips{display:flex;flex-wrap:wrap;gap:7px;padding:0 16px 12px}
+#ask-chips button{font:500 12.5px/1 var(--font-body);color:var(--fg);background:transparent;border:1px solid var(--line);padding:8px 10px;border-radius:2px;cursor:pointer}
+#ask-chips button:hover{border-color:var(--accent);color:var(--accent)}
+#ask form{display:flex;gap:8px;padding:12px 16px 14px;border-top:1px solid var(--line)}
+#ask input{flex:1;min-width:0;font:400 14.5px/1.4 var(--font-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);padding:10px 12px;border-radius:2px}
+#ask input:focus{outline:2px solid var(--accent);outline-offset:1px}
+#ask form button{font:600 13px/1 var(--font-cond);letter-spacing:.14em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border:0;padding:0 14px;border-radius:2px;cursor:pointer}
+@media (max-width:560px){#ask{right:12px;bottom:72px}#ask-btn{right:12px;bottom:12px}}
+@media print{#ask,#ask-btn{display:none}}
 </style>
 <!-- Google Analytics (replace measurement ID: G-ELMFE9MCLB) -->
 <script>(function(){var id="G-ELMFE9MCLB";if(id.indexOf("XXXX")>-1)return;var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id)})();</script>
 </head>
 <body>
+<div id="pre" aria-hidden="true"><canvas id="prec"></canvas><div class="pc"><div class="pn" id="prn">Md. Towfiqur Rahman</div><div class="tg">Data Analyst · Governance · Automation</div><div class="cd"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="var(--line)" stroke-width="1"/><circle id="prc" cx="24" cy="24" r="20" fill="none" stroke="var(--fg)" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="125.66" stroke-dashoffset="0" transform="rotate(-90 24 24)"/></svg><span id="prp">5</span></div></div><span class="lg"><b style="background:var(--signal)"></b>Industries &nbsp; <b style="background:var(--fg)"></b>Roles &nbsp; <b style="background:var(--accent)"></b>Skills</span><span class="ps">Click to skip</span></div>
+<script>
+(function(){
+  var pre=document.getElementById("pre"), root=document.documentElement;
+  var fin=false;
+  function done(){if(fin)return;fin=true;pre.classList.add("zo");setTimeout(function(){pre.classList.add("out");root.classList.remove("preon");root.classList.add("launch");setTimeout(function(){root.classList.remove("launch");if(pre.parentNode)pre.parentNode.removeChild(pre)},1100)},750)}
+  var skip=false;
+  if(skip||matchMedia("(prefers-reduced-motion: reduce)").matches||!pre.querySelector("canvas").getContext){pre.parentNode.removeChild(pre);return}
+  root.classList.add("preon");
+  pre.addEventListener("click",done);
+  setTimeout(done,7500);
+  var IN=["Advertising","FMCG","Energy","Marketplaces","Central Banking"];
+  var RO=["Data Analyst","MIS Executive","Operations","Coordination","Mentor"];
+  var SK=["SQL","BigQuery","Apps Script","Salesforce","Looker Studio","Governance","Automation","Data Quality","Reporting","Forecasting"];
+  var W=[].concat(IN.map(function(t){return {t:t,k:"i"}}),RO.map(function(t){return {t:t,k:"r"}}),SK.map(function(t){return {t:t,k:"s"}}));
+  var cv=document.getElementById("prec"), cx=cv.getContext("2d"), dpr=Math.min(2,window.devicePixelRatio||1), w=0,h=0;
+  var cs=getComputedStyle(root), col=[cs.getPropertyValue("--accent").trim()||"#4DA3FF",cs.getPropertyValue("--signal").trim()||"#F5A524",cs.getPropertyValue("--muted").trim()||"#8A97A8",cs.getPropertyValue("--fg").trim()||"#E8EEF6"];
+  var fam="Manrope,sans-serif"; try{document.fonts.load("400 16px Manrope")}catch(e){}
+  function size(){w=innerWidth;h=innerHeight;cv.width=w*dpr;cv.height=h*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener("resize",size);
+  var items=[];
+  (function(){
+    var fs0=w<700?13:18, mx=w<700?14:36, my=h*.07;
+    cx.font="400 "+fs0+"px "+fam;
+    var pool=W.filter(function(o){return o.t.length<=(w<700?12:15)}).sort(function(){return Math.random()-.5});
+    var g={i:[],r:[],s:[]}; pool.forEach(function(o){g[o.k].push(o)});
+    var mix=[]; while(g.i.length||g.r.length||g.s.length){["s","i","r"].forEach(function(k){if(g[k].length)mix.push(g[k].shift())})}
+    var cmap={i:col[1],r:col[3],s:col[0]};
+    var placed=[], padX=w<700?16:34, padY=w<700?20:30;
+    var nameHW=Math.min(w*.46,360), nameHH=120;
+    mix=mix.slice(0,(w<700?9:13)+Math.floor(Math.random()*5));
+    mix.forEach(function(o){
+      var T=o.t.toUpperCase(), tw=cx.measureText(T).width+4*T.length*1.0, hw=tw*.5*1.06+padX*.5, hh=fs0*.5+padY*.5+8;
+      var best=null,bd=-1;
+      for(var n=0;n<90;n++){
+        var x=mx+hw+Math.random()*(w-2*mx-2*hw), y=my+hh+Math.random()*(h-2*my-2*hh);
+        if(Math.abs(x-w/2)<nameHW+hw&&Math.abs(y-h/2)<nameHH+hh) continue;
+        var ok=true, md=1e9;
+        for(var k=0;k<placed.length;k++){
+          var P=placed[k], dx=Math.abs(x-P.x)-(hw+P.hw), dy=Math.abs(y-P.y)-(hh+P.hh);
+          if(dx<0&&dy<0){ok=false;break}
+          md=Math.min(md,Math.hypot(Math.max(dx,0),Math.max(dy,0)));
+        }
+        if(ok&&md>bd){bd=md;best={x:x,y:y}}
+      }
+      if(!best) return;
+      placed.push({x:best.x,y:best.y,hw:hw,hh:hh});
+      items.push({t:T,x:best.x,y:best.y,d:Math.random()*3200,c:cmap[o.k],b:false});
+    });
+  })();
+
+  var nW=items.length;
+  items.forEach(function(it){it.x0=it.x;it.y0=it.y;it.ph=Math.random()*6.28;it.w=true});
+  var dn=w<700?22:42;
+  for(var di=0;di<dn;di++){
+    var dx,dy,tries=0;
+    do{dx=Math.random()*w;dy=Math.random()*h;tries++}while(tries<20&&Math.abs(dx-w/2)<Math.max(170,w*.26)&&Math.abs(dy-h/2)<h*.14);
+    items.push({t:"",x0:dx,y0:dy,x:dx,y:dy,ph:Math.random()*6.28,d:Math.random()*3200,c:[col[0],col[1],col[2]][di%3],w:false});
+  }
+  var edges=[], seen={};
+  items.forEach(function(A,i){
+    var near=items.map(function(B,j){return [j,(A.x0-B.x0)*(A.x0-B.x0)+(A.y0-B.y0)*(A.y0-B.y0)]}).filter(function(o){return o[0]!==i}).sort(function(m,n){return m[1]-n[1]});
+    near.slice(0,A.w?4:2).forEach(function(o){
+      var j=o[0],key=Math.min(i,j)+"-"+Math.max(i,j); if(seen[key])return; seen[key]=1;
+      edges.push({a:i,b:j,u:Math.random(),bend:(Math.random()-.5)*.22,ww:A.w&&items[j].w});
+    });
+  });
+  var DUR=5000, t0=performance.now(), ring=document.getElementById("prc"), lab=document.getElementById("prp"), last=0;
+  function frame(now){
+    if(!document.body.contains(pre)) return;
+    var el=now-t0, p=Math.min(1,el/DUR), e=1-Math.pow(1-p,2);
+    cx.clearRect(0,0,w,h);
+    var fs=w<700?13:18;
+    items.forEach(function(it){
+      var q=Math.min(1,Math.max(0,(el-it.d)/1100)), k=1-Math.pow(1-q,3);
+      it.al=(it.w?.85:.55)*k; it.sc=.7+.3*k+(it.w?.03*Math.sin(el/700+it.ph):0);
+      it.x=it.x0+Math.sin(el/1500+it.ph)*(it.w?5:9); it.y=it.y0+Math.cos(el/1900+it.ph)*(it.w?4:8);
+    });
+    cx.lineWidth=1; cx.shadowBlur=0;
+    edges.forEach(function(g){
+      var A=items[g.a],B=items[g.b], st=Math.max(A.d,B.d)+250, pr=Math.min(1,Math.max(0,(el-st)/1100));
+      if(pr<=0) return; pr=1-Math.pow(1-pr,2);
+      var mx=(A.x+B.x)/2-(B.y-A.y)*g.bend, my=(A.y+B.y)/2+(B.x-A.x)*g.bend;
+      var gr=cx.createLinearGradient(A.x,A.y,B.x,B.y); gr.addColorStop(0,A.c); gr.addColorStop(1,B.c);
+      cx.globalAlpha=(g.ww?.5:.22)*Math.min(A.al,B.al)/(A.w?.85:.55)*pr; cx.strokeStyle=gr;
+      cx.beginPath(); cx.moveTo(A.x,A.y);
+      for(var n=1;n<=14;n++){var t=pr*n/14,m=1-t;cx.lineTo(m*m*A.x+2*m*t*mx+t*t*B.x,m*m*A.y+2*m*t*my+t*t*B.y)}
+      cx.stroke();
+      if(g.ww&&pr>=1){
+        var u=((el/3000)+g.u)%1,m2=1-u;
+        cx.globalAlpha=.9; cx.fillStyle=B.c; cx.shadowColor=B.c; cx.shadowBlur=10;
+        cx.beginPath(); cx.arc(m2*m2*A.x+2*m2*u*mx+u*u*B.x,m2*m2*A.y+2*m2*u*my+u*u*B.y,1.8,0,6.283); cx.fill(); cx.shadowBlur=0;
+      }
+    });
+    items.forEach(function(it){
+      if(it.al<.02) return;
+      cx.fillStyle=it.c; cx.shadowColor=it.c;
+      if(!it.w){cx.globalAlpha=it.al; cx.shadowBlur=8; cx.beginPath(); cx.arc(it.x,it.y,1.6,0,6.283); cx.fill(); cx.shadowBlur=0; return}
+      cx.globalAlpha=it.al; cx.shadowBlur=20;
+      cx.font="400 "+(fs*it.sc).toFixed(1)+"px "+fam;
+      try{cx.letterSpacing=(4*it.sc).toFixed(1)+"px"}catch(e){}
+      cx.textAlign="center"; cx.textBaseline="middle";
+      cx.fillText(it.t,it.x,it.y); cx.shadowBlur=6; cx.fillText(it.t,it.x,it.y);
+      cx.shadowBlur=0;
+      var ny=it.y+fs*it.sc*1.05, pu=.5+.5*Math.sin(el/500+it.ph);
+      cx.beginPath(); cx.arc(it.x,ny,2.2,0,6.283); cx.fill();
+      cx.globalAlpha=it.al*.35*(1-pu); cx.beginPath(); cx.arc(it.x,ny,2.2+pu*7,0,6.283); cx.stroke();
+    });
+    cx.globalAlpha=1;
+    var rem=Math.max(1,Math.ceil((DUR-el)/1000)); if(rem!==last){last=rem;lab.textContent=rem;lab.classList.remove("tick");void lab.offsetWidth;lab.classList.add("tick")} ring.style.strokeDashoffset=(p*125.66).toFixed(2);
+    if(p<1) requestAnimationFrame(frame); else setTimeout(done,250);
+  }
+  var pn=document.getElementById("prn");function go(){pn.classList.add("go")}
+  try{Promise.all([document.fonts.load("1em \"Pinyon Script\""),document.fonts.load("1em \"Allerta Stencil\"")]).then(go,go);setTimeout(go,900)}catch(e){go()}
+  requestAnimationFrame(frame);
+})();
+</script>
+
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
   <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
@@ -1098,6 +1329,88 @@ footer{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;p
       });
     }
   }catch(err){}
+})();
+</script>
+
+<button id="ask-btn" type="button" aria-expanded="false" aria-controls="ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.5-4.6A8 8 0 1 1 21 12z"/></svg><span>Hello Towfiq</span></button>
+<section id="ask" role="dialog" aria-label="Hello Towfiq, ask about Towfiqur" aria-modal="false" style="display:none">
+  <header><div><b>Hello Towfiq</b><small>Answers come from this resume</small></div><button type="button" id="ask-x" aria-label="Close chat">&times;</button></header>
+  <div id="ask-log" aria-live="polite"></div>
+  <div id="ask-chips"></div>
+  <form id="ask-form" autocomplete="off"><input id="ask-in" type="text" maxlength="200" placeholder="Ask about skills, roles, tools..." aria-label="Your question"><button type="submit">Ask</button></form>
+</section>
+<script>
+(function(){
+  var KB=[
+   {k:["who","about","introduce","summary","overview","yourself","towfiq","towfiqur"],a:"Md. Towfiqur Rahman is a data analyst based in Dhaka, Bangladesh. He has nearly 11 years of experience in data governance, Salesforce data quality and automated reporting with SQL, BigQuery and Google Apps Script. Since 2022 he has worked at Aleph Digital, and he has mentored more than 10,000 people in Excel and data analytics.",go:["#about","Read the About section"]},
+   {k:["current","now","today","aleph","present role","job now","working","employer","where does he work","where do you work"],a:"Since January 2022 Towfiq has been a Multiplatform Data Analyst (Operations Specialist) at Aleph Digital, South Asia Regional Operations. He looks after the data function for Bangladesh and Sri Lanka across Google, TikTok and OpenAI, and advises commercial directors on what data they need and how reliable it is.",go:["#experience","See full experience"]},
+   {k:["experience","years","career","history","background","work history","how long"],a:"About 11 years, across 5 industries. The path: Bangladesh Bank intern (2015), Bikroy.com (2016 to 2019), Bashundhara LP Gas (2019 to 2020), Kazi & Kazi Tea Estate (2020 to 2021), and Aleph Digital (2022 to today).",go:["#impact","See the career timeline"]},
+   {k:["skills","stack","tools","technology","technologies","tech","software","what does he use","expertise","good at"],a:"Data governance and quality: standards, CRM data integrity, reconciliation, audit controls.\nModeling and warehouse: SQL, Google BigQuery.\nAutomation: JavaScript, Google Apps Script.\nBI and reporting: Looker Studio, Google Sheets, Excel.\nAI-assisted analysis: Claude, Google AI Studio.\nPlatforms: Salesforce, Tally ERP, Google Ads, Meta Business Manager, TikTok Business Center.",go:["#stack","Open the Stack section"]},
+   {k:["sql","bigquery","warehouse","data model","modeling","modelling","query"],a:"Towfiq designed the reporting data layer in Google BigQuery and Google Sheets, bringing Salesforce and ad-platform data together through governed reference tables. He writes the SQL and maintains the mapper and reference tables behind the reports.",go:["#impact","See how the data moves"]},
+   {k:["automation","automate","apps script","script","pipeline","javascript","trigger","manual reporting"],a:"He built scheduled pipelines, row sync and clean-up with SQL and Google Apps Script, including BigQuery-to-Sheets flows with daily triggers. The code is AI-assisted, and he reviews and tests it before release.",go:["#impact","See the pipeline"]},
+   {k:["salesforce","crm","data quality","validation","standards"],a:"Towfiq sets and enforces Salesforce CRM data standards, including validation rules, quality checks and procedures, across multi-country teams. He also reconciles Salesforce booked data against platform API data by ad account and documents the gaps."},
+   {k:["governance","govern","audit","controls","compliance","reconciliation","reconcile"],a:"Data governance is the core of his work: data standards and procedures, CRM data integrity, reconciliation, audit controls and risk mitigation, applied to commercial and advertising data."},
+   {k:["ai","artificial","claude","llm","machine learning","predictive","forecast","ai studio","chatgpt","openai tools"],a:"He uses AI tools to automate manual reporting and to speed up code, always reviewing and testing the output. He also uses predictive models in Google AI Studio to assess quarterly trends and spot revenue leakage, then turns the findings into recommendations for business reviews."},
+   {k:["education","degree","study","university","mba","bba","diploma","college","qualification","academic"],a:"MBA in Management Information Systems (East West University, 2018), BBA in Management Information Systems (East West University, 2015), and a Post Graduate Diploma in Information Technology (Institute of Information Technology, Jahangirnagar University, 2021).",go:["#education","See Education"]},
+   {k:["mentor","teach","training","speaker","masterclass","coach","codertrust","coderstrust","futurenation","10,000","10000"],a:"Towfiq has coached and mentored more than 10,000 people in advanced Excel modeling, data analytics and reporting automation through CodersTrust and futurenation. He also taught the masterclass \"Unleash the Power of your Data with Excel\" on Aleph's Digital Ad Expert learning platform.",go:["#education","See mentorship and recognition"]},
+   {k:["award","recognition","achievement","achievements","promoted","promotion","employee of the month","covid","won"],a:"Employee of the Month and Team of the Month at Bikroy.com (multiple times), COVID-19 Front Fighter at Kazi & Kazi Tea Estate, and a promotion from Sales Coordinator to Senior Executive within six months.",go:["#impact","See key achievements"]},
+   {k:["industry","industries","sector","domain","fmcg","energy","advertising","marketplace","banking"],a:"Five industries: digital advertising, FMCG distribution, energy (LPG), online marketplaces and central banking."},
+   {k:["market","markets","country","countries","region","bangladesh","sri lanka","cambodia","nepal","uae","coverage"],a:"Today he covers Bangladesh and Sri Lanka. Earlier coverage included Cambodia, Nepal and the UAE."},
+   {k:["platform","platforms","google","tiktok","openai","meta","spotify","ads"],a:"Platforms covered today: Google, TikTok and OpenAI. Earlier: Meta and Spotify."},
+   {k:["kazi","tea estate","tally","distributor"],a:"At Kazi & Kazi Tea Estate (Mar 2020 to Nov 2021) he was Senior Executive, Coordination & MIS. He ran automated Excel reporting that joined sales, inventory and distributor data, reconciled distributor data in Tally ERP, and built the KPI and territory datasets behind quarterly incentive calculations."},
+   {k:["bikroy","marketplace moderation","fraud","service center"],a:"At Bikroy.com (Apr 2016 to Sep 2019) he was Sales & Service Center Executive. He oversaw ad moderation quality and fraud detection, and built management reports on turnaround, resolution rates and productivity."},
+   {k:["bashundhara","lpg","gas","autogas"],a:"At Bashundhara LP Gas (Oct 2019 to Feb 2020) he was MIS Executive. He analyzed market share, distribution reach and volume across LPG, Food and Autogas, and validated trade client and distributor databases."},
+   {k:["bangladesh bank","central bank","intern","internship"],a:"In late 2015 he interned at Bangladesh Bank (Central Bank of Bangladesh), compiling technical system documentation and tracking software milestone compliance for information systems."},
+   {k:["location","where","based","city","dhaka","timezone","time zone","live"],a:"Towfiq is based in Dhaka, Bangladesh (UTC+6)."},
+   {k:["contact","hire","hiring","email","reach","message","job","opportunity","available","availability","open to","work with","consult","freelance","project","relocate","relocation","visa","salary","phone","number"],a:"Towfiq doesn't publish an email or phone number here. The quickest way is the contact form on this page: pick the reason (job opportunity, consulting or project, speaking or mentoring) and he will reply by email. Details such as availability or relocation are best discussed directly.",go:["#contact","Open the contact form"]},
+   {k:["linkedin","facebook","whatsapp","social","profile","connect"],a:"You can find the LinkedIn, Facebook and WhatsApp buttons at the top of this page, or use the contact form to send a message.",go:["#top","Go to the top"]},
+   {k:["resume","cv","download","pdf"],a:"A downloadable CV isn't published on this site. Use the contact form and Towfiq can send one over.",go:["#contact","Open the contact form"]},
+   {k:["how data moves","data flow","flow","reporting pipeline","dashboard","dashboards","looker","report","reports"],a:"A typical pipeline: Salesforce CRM and ad-platform APIs feed BigQuery, where data becomes governed tables. Apps Script keeps them in sync, Sheets and Looker Studio carry the reports, and monthly and quarterly business reviews turn findings into recommendations.",go:["#impact","See the animated pipeline"]},
+   {k:["hello","hi","hey","good morning","good evening","greetings"],a:"Hello. Ask me anything about Towfiq's experience, skills, tools or how to get in touch."},
+   {k:["thanks","thank you","cheers","great","awesome"],a:"You are welcome. Anything else you would like to know?"}
+  ];
+  var CHIPS=["What does he do now?","Skills and tools","Experience","Education","How to contact him"];
+  var btn=document.getElementById("ask-btn"),box=document.getElementById("ask"),log=document.getElementById("ask-log"),chips=document.getElementById("ask-chips"),inp=document.getElementById("ask-in"),form=document.getElementById("ask-form");
+  var started=false;
+  function norm(t){return " "+t.toLowerCase().replace(/[^a-z0-9, ]+/g," ").replace(/\s+/g," ").trim()+" "}
+  function find(q){
+    var n=norm(q),best=null,bs=0;
+    KB.forEach(function(e){
+      var sc=0; e.k.forEach(function(w){
+        var hit=n.indexOf(w.indexOf(" ")>-1||w.length<=3?" "+w+" ":" "+w);
+        if(hit>-1) sc+=w.length>5?2:(w.length>2?1.2:.8);
+      });
+      if(sc>bs){bs=sc;best=e}
+    });
+    return bs>=.8?best:null;
+  }
+  function add(text,cls,go){
+    var d=document.createElement("div"); d.className="am "+cls; d.textContent=text;
+    if(go){var a=document.createElement("a");a.className="go";a.href=go[0];a.textContent=go[1];a.addEventListener("click",function(e){var t=document.querySelector(go[0]);if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth"});if(innerWidth<700)close()}});d.appendChild(document.createElement("br"));d.appendChild(a)}
+    log.appendChild(d); log.scrollTop=log.scrollHeight; return d;
+  }
+  function chipset(list){
+    chips.innerHTML=""; list.forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c;b.addEventListener("click",function(){ask(c)});chips.appendChild(b)});
+  }
+  function ask(q){
+    q=q.trim(); if(!q) return; add(q,"me");
+    var ty=document.createElement("div"); ty.className="am bot typing"; ty.innerHTML="<i></i><i></i><i></i>"; log.appendChild(ty); log.scrollTop=log.scrollHeight;
+    setTimeout(function(){
+      log.removeChild(ty);
+      var e=find(q);
+      if(e) add(e.a,"bot",e.go);
+      else add("I can only answer from what is on this page, and I don't have that one. Try asking about skills, current role, experience, education, mentoring, or how to get in touch. For anything else, the contact form reaches Towfiq directly.","bot",["#contact","Open the contact form"]);
+      chipset(CHIPS);
+    },450);
+  }
+  function open(){box.style.display="flex";box.classList.add("open");btn.setAttribute("aria-expanded","true");
+    if(!started){started=true;add("Hi, I answer questions about Towfiq using only the information on this site. Pick a topic or type your own question.","bot");chipset(CHIPS)}
+    setTimeout(function(){inp.focus()},50)}
+  function close(){box.classList.remove("open");box.style.display="none";btn.setAttribute("aria-expanded","false")}
+  btn.addEventListener("click",function(){box.classList.contains("open")?close():open()});
+  document.getElementById("ask-x").addEventListener("click",close);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("open"))close()});
+  form.addEventListener("submit",function(e){e.preventDefault();var v=inp.value;inp.value="";ask(v)});
 })();
 </script>
 </body>
